@@ -1,0 +1,119 @@
+@font-face {
+    font-family: "Inter";
+    src: url(/Fonts/Inter-VariableFont_opsz\,wght.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+a{
+    color: white;
+    font-size: 24px;
+    line-height: 32px;
+    text-decoration: none;
+}
+
+body{
+    background: #15161A;
+    font-family: 'Inter';
+    color: white;
+    font-size: 24px;
+    line-height: 32px;
+}
+
+.wrap{
+    max-width: 1024px;
+    margin: 0 auto;
+}
+
+header{
+    margin: 124px auto 84px auto;
+    display: flex;
+    justify-content: start;
+}
+
+h1{
+    font-size: 48px;
+    line-height: 56px;
+    font-weight: 600;
+}
+.header__avatar{
+    border-radius: 240px;
+    width: 248px;
+    height: 248px;
+    border: #3D6BF4 6px solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto 80px auto 0;
+}
+
+.header__avatar img{
+    border-radius: 50%;
+    max-height: 224px;
+}
+
+.header__prof{
+    font-size: 32px;
+    color: rgba(255, 255, 255, 0.8);
+
+}
+
+.header__location{
+    margin: 16px 0 0 54px;
+    color: rgba(255, 255, 255, 0.8);
+    position: relative;
+
+}
+
+.header__location::before{
+    content: url(/Resources/Location.png);
+    position: absolute;
+    left: -54px;
+}
+
+.header__links{
+    display: flex;
+    margin-top: 32px;
+}
+
+.header__col{
+    margin-right: 80px;
+}
+
+.header__link{
+    display: block;
+    font-size: 20px;
+    position: relative;
+    margin-left: 54px;
+    margin-bottom: 16px;
+}
+
+.header__link::before{
+    position: absolute;
+    left: -54px;
+}
+
+.header__link--email::before{
+    content: url(/Resources/Email.png);
+}
+
+.header__link--linked::before{
+    content: url(/Resources/Linkedin.png);
+}
+
+.header__link--git::before{
+    content: "";
+    background: url(/Resources/github.png);
+
+background-size: 100% 100%;
+    width: 32px;
+    height: 32px;
+    font-size: 12px;
+}
+
+.header__link--partf::before{
+    content: url(/Resources/Figma.png);
+}
